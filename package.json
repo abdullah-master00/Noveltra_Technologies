@@ -1,0 +1,22 @@
+{
+  "name": "noveltra-technologies",
+  "version": "1.0.0",
+  "description": "Noveltra Technologies - Engineering tomorrow's digital infrastructure",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build complete - static site'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "noveltra",
+    "technologies",
+    "networking",
+    "cybersecurity"
+  ],
+  "author": "Noveltra Technologies",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.3.1"
+  }
+}
